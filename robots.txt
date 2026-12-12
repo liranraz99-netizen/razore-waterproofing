@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Sitemap: https://liranraz99-netizen.github.io/razore-waterproofing/sitemap.xml
+Sitemap: https://liranraz99-netizen.github.io/razore-waterproofing/image-sitemap.xml
