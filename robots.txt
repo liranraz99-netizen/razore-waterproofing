@@ -12,5 +12,5 @@ User-agent: Google-Extended
 User-agent: Applebot-Extended
 Allow: /
 
-Sitemap: https://liranraz99-netizen.github.io/razore-waterproofing/sitemap.xml
-Sitemap: https://liranraz99-netizen.github.io/razore-waterproofing/image-sitemap.xml
+Sitemap: https://waterproofing-israel.com/sitemap.xml
+Sitemap: https://waterproofing-israel.com/image-sitemap.xml
